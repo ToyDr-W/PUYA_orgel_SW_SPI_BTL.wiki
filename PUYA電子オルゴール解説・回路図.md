@@ -37,6 +37,7 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 | ├── **orgel_SW_F002A_8_SPI_BTL/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **orgel_SW_F002A_16_SPI_BTL/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
+| └── **tool_song/** | 曲データのインデックス処理用ツール | `sss.bat`、`ttt.bat` など |
 | └── **tool_voice/** | 音声データの変換・処理用ツール群 | `txt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
 | └── **voice_Mirrorna/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
 | └── **voiceS_GRADUATE/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
@@ -63,7 +64,13 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5d061bb9-e4ac-4426-93e8-1664690587ff" alt="回路図 (Circuit Schematic)" width="80%">
+  <img width="80%" alt="orgel_SW_F002A_8_SPI_BTL" src="https://github.com/user-attachments/assets/f4b52c9b-e98b-46b3-a06c-2231d3a564a9" />
+  <br>
+  <em>▲ orgel_SW_F002A_8_SPI_BTL 回路図</em>
+  <br>
+  <br>
+  <br>
+  <img width="80%" alt="orgel_SW_F002A_16_SPI_BTL" src="https://github.com/user-attachments/assets/2b6297bf-c67f-4cf6-bfb0-336272bf5db9" />
   <br>
   <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
 </p>
@@ -73,13 +80,23 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 ### 🗺 基板レイアウト (PCB Layout)
 
 <p align="center">
-  <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-  <img src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" alt="基板レイアウト 表面" width="45%">
+<!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
+  <img width="45%" alt="orgel_SW_F002A_8_SPI_BTL" src="https://github.com/user-attachments/assets/51662417-930e-4c1d-a145-3e11297f635b" />
+  <em>▲ 基板レイアウト表面（上：回路図再掲 / 下：EasyEDA画面）</em>
+  <br>
+  <br>
+  <img width="45%" alt="orgel_SW_F002A_8_SPI_BTL_pcb" src="https://github.com/user-attachments/assets/6e5f7650-347d-4d38-87f0-7cfed2f631b8" />
+  <br>
+  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
+  <br>
+  <br>
+  <br>
+  <img width="45%" alt="orgel_SW_F002A_SPI_BTL (1)" src="https://github.com/user-attachments/assets/151deb8a-4264-4ce6-8028-1f8dd95e29bd" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-  <img src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" alt="基板レイアウト 裏面" width="45%">
+  <img width="45%" alt="orgel_SW_F002A_SPI_BTL (2)" src="https://github.com/user-attachments/assets/527f9a70-e8cb-4f99-a5fe-d9dca012421a" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
@@ -88,9 +105,13 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
 2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
-<img src="https://github.com/user-attachments/assets/b5408cc8-f927-4564-9822-16aa7b7236d5" alt="261004_GRADUATE (0)" width="30%">
- <img src="https://github.com/user-attachments/assets/918297a7-33f5-4bb5-ad27-0e0875e74cf3" alt="261004_SNOW_MIKU" width="30%">
- <img src="https://github.com/user-attachments/assets/e397bdcd-33c8-4351-b9df-66618970af80" alt="261004_GRADUATE (1)" width="30%">
+  
+<p align="center">
+  <img width="45%" alt="260929_JLCPCB" src="https://github.com/user-attachments/assets/3d0b39b9-d29f-4b9b-ba12-a16e288c34e2" />
+</p>
+
+
+
 
 ---
 
