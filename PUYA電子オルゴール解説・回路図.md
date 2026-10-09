@@ -141,7 +141,7 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 更新情報
-- **2026/10/9 (Rev 1.2)**: 音声S再生インデックスを'IMA-ADPCM'に統一。一部バグ修正とアップデート。
+- **2026/10/9 (Rev 1.2)**: 音声S再生インデックスを`IMA-ADPCM`に統一。一部バグ修正とアップデート。
 - **2026/9/19**: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。SPI-ADPCMサポート。
 
 </details>
