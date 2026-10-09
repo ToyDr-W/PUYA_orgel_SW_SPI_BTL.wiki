@@ -82,6 +82,7 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
   <img width="45%" alt="orgel_SW_F002A_8_SPI_BTL" src="https://github.com/user-attachments/assets/51662417-930e-4c1d-a145-3e11297f635b" />
+  <br>
   <em>▲ 基板レイアウト表面（上：回路図再掲 / 下：EasyEDA画面）</em>
   <br>
   <br>
