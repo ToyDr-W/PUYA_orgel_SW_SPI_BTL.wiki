@@ -88,7 +88,7 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
   <br>
   <img width="45%" alt="orgel_SW_F002A_8_SPI_BTL_pcb" src="https://github.com/user-attachments/assets/6e5f7650-347d-4d38-87f0-7cfed2f631b8" />
   <br>
-  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
+  <em>▲ 基板レイアウト（表面の3Dイメージ / 裏面はメッシュGND仕様）</em>
   <br>
   <br>
   <br>
@@ -99,7 +99,7 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
   <br>
   <img width="45%" alt="orgel_SW_F002A_SPI_BTL (2)" src="https://github.com/user-attachments/assets/527f9a70-e8cb-4f99-a5fe-d9dca012421a" />
   <br>
-  <em>▲ 基板レイアウト（表面の3Dイメージ / 裏面はメッシュGND仕様）</em>
+  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
 </p>
 
