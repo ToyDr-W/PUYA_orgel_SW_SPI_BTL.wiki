@@ -65,7 +65,7 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-
+<img width="80%" alt="orgel_SW_F002A_16_SPI_BTL" src="https://github.com/user-attachments/assets/358d04fe-ae65-4753-8d12-1507cfde98d8" />
   <br>
   <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
 </p>
@@ -105,7 +105,8 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 <details>
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
-### 📄 本リポジトリの更新情報
+### 📄 本リポジトリの更新情報（オリジナルの開発元の更新を随時反映します）
+- **2026/10/18**: v1.1.0 （改版、安定版） 2026/10/18 ＳＰＩフラッシュのＩＳＰ書き込みのサポート
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版） 2026/9/2 ＩＭＡ－ＡＤＰＣＭをサポート
 
 </details>
