@@ -65,12 +65,16 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
+<img width="80%" alt="orgel_F002A_8_SPI_BTL" src="https://github.com/user-attachments/assets/0f6d6d14-f6de-4bf3-b317-cfdacc510dff" />
+  <br>
+  <em>▲ orgel_SW_F002A_8_SPI_BTL 回路図</em>
+<br>
+<br>
 <img width="80%" alt="orgel_SW_F002A_16_SPI_BTL" src="https://github.com/user-attachments/assets/358d04fe-ae65-4753-8d12-1507cfde98d8" />
   <br>
   <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
-</p>
-
 <br>
+</p>
 
 ### 🗺 基板レイアウト例 (PCB Layout)
 
@@ -85,6 +89,15 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
   <br>
   <em>▲ 基板レイアウト（基板裏面はメッシュGND仕様）</em>
   <br>
+  <br>
+<img width="60%" alt="orgel_F002A_8_SPI_BTL (1)" src="https://github.com/user-attachments/assets/a6302a00-e20d-4efe-8f45-363ce091b644" />
+  <br>
+  <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：基板の3Dイメージ）</em>
+  <br>
+  <br>
+<img width="60%" alt="orgel_F002A_8_SPI_BTL (2)" src="https://github.com/user-attachments/assets/b49ccd1f-ab63-47e2-8007-fcbf10e517ca" />
+  <br>
+  <em>▲ 基板レイアウト（基板裏面はメッシュGND仕様）</em>
   <br>
   <br>
 </p>
