@@ -80,22 +80,22 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="60%" alt="PUYA_grgel_SW_SPI_BTL (1)" src="https://github.com/user-attachments/assets/b21bfb13-00b5-4542-afb2-1249742ca619" />
-  <br>
-  <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：基板の3Dイメージ）</em>
-  <br>
-  <br>
-<img width="60%" alt="PUYA_grgel_SW_SPI_BTL (2)" src="https://github.com/user-attachments/assets/86999f8a-25a4-4b28-a71e-7bd5dc4143c7" />
-  <br>
-  <em>▲ 基板レイアウト（基板裏面はメッシュGND仕様）</em>
-  <br>
-  <br>
 <img width="60%" alt="orgel_F002A_8_SPI_BTL (1)" src="https://github.com/user-attachments/assets/a6302a00-e20d-4efe-8f45-363ce091b644" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：基板の3Dイメージ）</em>
   <br>
   <br>
 <img width="60%" alt="orgel_F002A_8_SPI_BTL (2)" src="https://github.com/user-attachments/assets/b49ccd1f-ab63-47e2-8007-fcbf10e517ca" />
+  <br>
+  <em>▲ 基板レイアウト（基板裏面はメッシュGND仕様）</em>
+  <br>
+  <br>
+<img width="60%" alt="PUYA_grgel_SW_SPI_BTL (1)" src="https://github.com/user-attachments/assets/b21bfb13-00b5-4542-afb2-1249742ca619" />
+  <br>
+  <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：基板の3Dイメージ）</em>
+  <br>
+  <br>
+<img width="60%" alt="PUYA_grgel_SW_SPI_BTL (2)" src="https://github.com/user-attachments/assets/86999f8a-25a4-4b28-a71e-7bd5dc4143c7" />
   <br>
   <em>▲ 基板レイアウト（基板裏面はメッシュGND仕様）</em>
   <br>
@@ -119,6 +119,7 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報（オリジナルの開発元の更新を随時反映します）
+- **2026/10/19**: v1.1.1 （Wiki/Homeの更新） 回路図と基板レイアウト図に、８ピンデバイス分を追加）
 - **2026/10/18**: v1.1.0 （改版、安定版） 2026/10/18 ＳＰＩフラッシュのＩＳＰ書き込みのサポート
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版） 2026/9/2 ＩＭＡ－ＡＤＰＣＭをサポート
 
