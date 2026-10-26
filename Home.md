@@ -4,6 +4,9 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 > 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」に対応した最新のピン割り当て・回路図**を掲載しています。
 > 
 > ※2026年10月14日以前の初期回路（旧プロトタイプ基板など）の情報をお探しの場合は、こちらの [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/wiki/v1.0.0_Proto) ページをご参照ください。
+> 
+> *Please refer to the [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/wiki/v1.0.0_Proto) page for early circuit designs and legacy prototype boards used prior to October 14, 2026.
+>
 
 
 
@@ -26,6 +29,22 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 - **省エネ・省コスト**：電力消費効率に優れた`BTL=3`出力で、100均のおにぎり容器に収まる省スペース設計。
 - **面実装（SMD）の練習基板**: JLCPCB等の格安基板製造サービスを活用し、面実装技術の練習を兼ねた設計例。
 - **低コスト**: 10cm角の基板に6〜9枚を面付け可能（1枚あたり数十円の超低コスト）。
+
+---
+
+> [!NOTE]
+> ### 📥 最新データのダウンロードについて（v1.2.0正式リリースまで）
+> 現在は評価版として位置付けて `v1.1.2` をリリースしました。
+> バグ修正等の最終調整中のため 2週間ほど様子を見て、安定後に **v1.2.0（安定版）** としてリリース予定です。
+> 
+> 最新の回路図やプログラム一式をお使いになりたい方は、お手数ですが一度リポジトリ（トップページ）の **[Code（コード）] タブ** に戻り、緑色の **[Code] ボタン ➔ [Download ZIP]** から最新データをダウンロードしてご利用ください。
+>
+> ---
+>
+> ### 📥 Downloading the Latest Data (Prior to v1.2.0 Official Release)
+> Released the evaluation version `v1.1.2` of this project. We plan to officially release **v1.2.0 (Stable version)** in about two weeks.
+> 
+> To use the latest circuits and source code now, please go back to the (Repository Top) **[Code] tab**, and click the green **[Code] button ➔ [Download ZIP]** to download the latest files directly.
 
 ---
 
