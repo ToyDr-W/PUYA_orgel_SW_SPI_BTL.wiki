@@ -97,6 +97,10 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 ### 🗺 基板レイアウト例 (PCB Layout)
 
+> 基板レイアウト裏面の GNDメッシュ 仕様を手動で付け足したため、表面（部品面）の GND配線 が一部重複しています。
+> 現在、基板レイアウトを再設計しているところです。近日中に、コチラの画像と置き換えて修正更新します。
+> 
+
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
 <img width="36%" alt="orgel_F002A_8_SPI_BTL (1)" src="https://github.com/user-attachments/assets/a6302a00-e20d-4efe-8f45-363ce091b644" />
