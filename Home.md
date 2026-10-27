@@ -32,22 +32,6 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 ---
 
-> [!NOTE]
-> ### 📥 最新データのダウンロードについて（v1.2.0正式リリースまで）
-> 現在は評価版との位置付けで `v1.1.2` をリリースしました。
-> バグ修正等の最終調整中のため 2週間ほどの試験運用を経て、安定動作確認後に **v1.2.0（安定版）** としてリリース予定です。
-> 
-> 最新の回路図やプログラム一式をお使いになりたい方は、お手数ですが一度リポジトリ（トップページ）の **[Code（コード）] タブ** に戻り、緑色の **[Code] ボタン ➔ [Download ZIP]** から最新データをダウンロードしてご利用ください。
->
-> ---
->
-> ### 📥 Downloading the Latest Data (Prior to v1.2.0 Official Release)
-> Released the evaluation version `v1.1.2` of this project. We plan to officially release **v1.2.0 (Stable version)** in about two weeks.
-> 
-> To use the latest circuits and source code now, please go back to the (Repository Top) **[Code] tab**, and click the green **[Code] button ➔ [Download ZIP]** to download the latest files directly.
-
----
-
 ### 🛠️ 現役ドクターの皆様へ：修理報告・カルテ募集中！
 本プログラム（PUYA_orgelシリーズ）を活用し、おもちゃのマイコン換装やオルゴール化による修理（蘇生）に成功しましたら、ぜひ知見をご共有ください！
 皆様が残した1つのカルテが、全国の同志の「次の臨床」を支える大きな力になります。
@@ -71,6 +55,23 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 * **`orgel_SW_F002A_8`**: 省スペースな8ピンパッケージ採用、スイッチ切り替えとBTL駆動を両立した小型おもちゃ向け。
 * **`orgel_SW_F002A_16`**: 16ピンパッケージ採用、複数スイッチやセンサー制御、LEDなどを追加しやすく拡張性が高い。
+
+
+> [!NOTE]
+> ### 📥 最新データのダウンロードについて（v1.2.0正式リリースまで）
+> 開発元（名張市つつじが丘おもちゃ病院様）の公開ダウンロードファイルは随時更新されます。次のアップデートがあったときは、本リポジトリへの反映は しばらく様子を見て、安定後に **v1.2.0（安定版）** としてリリース予定です。
+> 
+> それまでの間、最新の回路図およびプログラム一式をダウンロードするには、
+> [ここをクリックしてください。 ⬇️](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/archive/refs/heads/main.zip)
+> ダウンロード（6.4 MBのZIPファイル）が直ちに開始されます。
+>
+> ---
+>
+> ### 📥 Downloading the Latest Data (Prior to v1.2.0 Official Release)
+> The file made available for download by the developer (Nabari City Tsutsujigaoka Toy Hospital) is updated periodically. When a new update is released, it will not be immediately incorporated into this repository; instead, we will monitor it for a while, and once it has proven stable, we plan to release it as **v1.2.0 (stable version)**.
+> 
+> In the meantime, [please click here to download ⬇️](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/archive/refs/heads/main.zip) the latest circuit diagrams and the complete set of programs. The download (6.4 MB ZIP file) will begin immediately.
+> 
 
 ---
 
