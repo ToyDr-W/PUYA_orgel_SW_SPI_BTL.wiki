@@ -148,7 +148,7 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
 
 <p align="center">
-  <img width="45%" alt="260929_JLCPCB" src="https://github.com/user-attachments/assets/3d0b39b9-d29f-4b9b-ba12-a16e288c34e2" />
+<img width="45%" alt="PUYA_orgel_SPI_BTL" src="https://github.com/user-attachments/assets/bae97f9e-0694-4787-86ad-068a138ce371" />
 </p>
 
 
