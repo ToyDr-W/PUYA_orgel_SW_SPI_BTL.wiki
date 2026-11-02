@@ -3,8 +3,12 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 > 💡 **Circuit Schematic Version Notice**
 > 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」に対応した最新のピン割り当て・回路図**を掲載しています。
 > 
+> ※2026年10月26日以前の評価版回路（プロトタイプ基板など）の情報については、こちらの [v1.1.2_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/wiki/v1.1.2_Proto) ページをご参照ください。
+> 
 > ※2026年10月14日以前の初期回路（旧プロトタイプ基板など）の情報をお探しの場合は、こちらの [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/wiki/v1.0.0_Proto) ページをご参照ください。
 > 
+> *Please refer to the [v1.1.2_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/wiki/v1.1.2_Proto) page for evaluation circuit (provisional board) used prior to October 26, 2026.
+>
 > *Please refer to the [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/wiki/v1.0.0_Proto) page for early circuit designs and legacy prototype boards used prior to October 14, 2026.
 >
 
@@ -124,20 +128,23 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 ### 🗺 基板レイアウト例 (PCB Layout)
 
-> 基板レイアウト裏面の GNDメッシュ 仕様を手動で付け足したため、表面（部品面）の GND配線 が一部重複しています。
-> 現在、基板レイアウトを再設計しているところです。近日中に、コチラの画像と置き換えて修正更新します。
+> 基板レイアウト裏面の `GNDメッシュ` 領域を、マイコン系とアンプ系に２分割して雑音の回り込みを極力低減します。
+> 2026/11/2 現在、基板レイアウトを再設計して、暫定版公開直後の画像と置き換え更新しました。
 > 
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="36%" alt="orgel_F002A_8_SPI_BTL (1)" src="https://github.com/user-attachments/assets/a6302a00-e20d-4efe-8f45-363ce091b644" />
-<img width="45%" alt="PUYA_grgel_SW_SPI_BTL (1)" src="https://github.com/user-attachments/assets/b21bfb13-00b5-4542-afb2-1249742ca619" />
+<img width="40%" alt="PUYA_orgel_F002A_16_SPI_BTL (1)" src="https://github.com/user-attachments/assets/c68e5790-a43c-4629-9a2d-f2110aa123a8" />
+<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (1)" src="https://github.com/user-attachments/assets/cfc475df-eecc-47bc-9201-232f600b4ab6" />
+  <br>
+<img width="40%" alt="PUYA_orgel_F002A_16_SPI_BTL (2)" src="https://github.com/user-attachments/assets/4afbf778-6994-45ee-8c80-23467749ee79" />
+<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (2)" src="https://github.com/user-attachments/assets/2c897ab2-d152-4abb-b2e9-a0f269155562" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：基板の3Dイメージ）</em>
   <br>
   <br>
-<img width="35%" alt="orgel_F002A_8_SPI_BTL (2)" src="https://github.com/user-attachments/assets/b49ccd1f-ab63-47e2-8007-fcbf10e517ca" />
-<img width="45%" alt="PUYA_grgel_SW_SPI_BTL (2)" src="https://github.com/user-attachments/assets/86999f8a-25a4-4b28-a71e-7bd5dc4143c7" />
+<img width="40%" alt="PUYA_orgel_F002A_16_SPI_BTL (3)" src="https://github.com/user-attachments/assets/273d1fd9-e8ea-4cca-9f87-db49d093b077" />
+<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (3)" src="https://github.com/user-attachments/assets/8e81c753-5e70-49a4-a973-da9ec4e21a08" />
   <br>
   <em>▲ 基板レイアウト（基板裏面はメッシュGND仕様）</em>
   <br>
@@ -160,8 +167,9 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報（オリジナルの開発元の更新を随時反映します）
+- **2026/11/02**: v1.1.3 （Wiki/Homeの更新） 基板レイアウトで `GNDメッシュ` 領域を見直して修正更新
 - **2026/10/27**: v1.1.2 （評価版をリリース） wiki/v1.1.2_Protoを追加、wiki/Homeを修正更新
-- **2026/10/19**: v1.1.1 （Wiki/Homeの更新） 回路図と基板レイアウト図に、８ピンデバイス分を追加）
+- **2026/10/19**: v1.1.1 （Wiki/Homeの更新） 回路図と基板レイアウト図に、８ピンデバイス分を追加
 - **2026/10/18**: v1.1.0 （改版、安定版） 2026/10/18 ＳＰＩフラッシュのＩＳＰ書き込みのサポート
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版） 2026/9/2 ＩＭＡ－ＡＤＰＣＭをサポート
 
