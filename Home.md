@@ -111,18 +111,19 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 > 💡 **Circuit Schematic Version Notice**
 > 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」に対応した最新のピン割り当て・回路図**を掲載しています。
+> 低電圧時の動作安定と雑音低減を図るため、各ICの直近に電源パスコンを適宜追加挿入しています。
 > 
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-<img width="80%" alt="orgel_F002A_8_SPI_BTL" src="https://github.com/user-attachments/assets/0f6d6d14-f6de-4bf3-b317-cfdacc510dff" />
-  <br>
-  <em>▲ orgel_SW_F002A_8_SPI_BTL 回路図</em>
-<br>
-<br>
-<img width="80%" alt="orgel_SW_F002A_16_SPI_BTL" src="https://github.com/user-attachments/assets/358d04fe-ae65-4753-8d12-1507cfde98d8" />
+<img width="90%" alt="PUYA_orgel_F002A_16_SPI_BTL" src="https://github.com/user-attachments/assets/bea0f1a5-d119-404e-9d66-f210ba030c44" />
   <br>
   <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
+<br>
+<br>
+<img width="90%" alt="PUYA_orgel_F002A_8_SPI_BTL" src="https://github.com/user-attachments/assets/aa160bcb-82cf-4895-8fcd-e8697d1f8dd9" />
+  <br>
+  <em>▲ orgel_SW_F002A_8_SPI_BTL 回路図</em>
 <br>
 </p>
 
