@@ -135,16 +135,16 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
 <img width="40%" alt="PUYA_orgel_F002A_16_SPI_BTL (1)" src="https://github.com/user-attachments/assets/c68e5790-a43c-4629-9a2d-f2110aa123a8" />
-<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (1)" src="https://github.com/user-attachments/assets/cfc475df-eecc-47bc-9201-232f600b4ab6" />
+<img width="45%" alt="PUYA_orgel_F002A_8_SPI_BTL (1)" src="https://github.com/user-attachments/assets/cfc475df-eecc-47bc-9201-232f600b4ab6" />
   <br>
 <img width="40%" alt="PUYA_orgel_F002A_16_SPI_BTL (2)" src="https://github.com/user-attachments/assets/4afbf778-6994-45ee-8c80-23467749ee79" />
-<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (2)" src="https://github.com/user-attachments/assets/2c897ab2-d152-4abb-b2e9-a0f269155562" />
+<img width="45%" alt="PUYA_orgel_F002A_8_SPI_BTL (2)" src="https://github.com/user-attachments/assets/2c897ab2-d152-4abb-b2e9-a0f269155562" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：基板の3Dイメージ）</em>
   <br>
   <br>
 <img width="40%" alt="PUYA_orgel_F002A_16_SPI_BTL (3)" src="https://github.com/user-attachments/assets/273d1fd9-e8ea-4cca-9f87-db49d093b077" />
-<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (3)" src="https://github.com/user-attachments/assets/8e81c753-5e70-49a4-a973-da9ec4e21a08" />
+<img width="45%" alt="PUYA_orgel_F002A_8_SPI_BTL (3)" src="https://github.com/user-attachments/assets/8e81c753-5e70-49a4-a973-da9ec4e21a08" />
   <br>
   <em>▲ 基板レイアウト（基板裏面はメッシュGND仕様）</em>
   <br>
