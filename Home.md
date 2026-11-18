@@ -19,6 +19,16 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 本プロジェクトは、名張市つつじが丘おもちゃ病院 院長Dr.大泉さま をはじめとする先達の修理事例やノウハウをリサーチし、その成果を共有・発展させる精神に基づき、糸魚川で活動する私（おもちゃクリニックゆりかご 代表ToyDr.わたなべ）の責任で公開しています。
 安価なマイコン **PY32F002A** を使用し、電子オルゴール演奏と *ADPCM* 音声をコンカレントに再生、周辺回路の制御機能も含めて実装可能で、おもちゃ修理への応用を目指したファームウェアの提案です。
 各地のおもちゃ病院で活動するドクターの皆さまが、各自で基板を発注・製作して修理やカスタマイズに活用できるよう、回路図・基板レイアウト例・ソースコードを公開しています。
+<p align="center">
+  <br>
+  <a href="<p align="center">
+  <br>
+  <a href="https://youtu.be/BIdHJYOoOMQ?si=h7QThXw21s1Fm-mC">
+<img src="https://github.com/user-attachments/assets/36ef7815-7113-41d0-aee8-45531e684696" alt="251011_NATURE" width="40%">
+  <br>
+       <em>▶️ YouTubeで動作確認動画を再生する ↗</em>
+  </a>
+</p>
 
 ---
 
@@ -45,14 +55,6 @@ Welcome to the PUYA_orgel_SW_SPI_BTL wiki!
 
 #### 👉 **[おもちゃ修理・マイコン換装 報告フォームからカルテを投稿する](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/issues)**
 （Issues画面右上の「New issue」ボタンをクリックし、報告フォームを選択）
-<p align="center">
-  <br>
-  <a href="https://youtu.be/OHc7AwMBYVM?si=gm93Tp4iBv0YjcbH">
-<img src="https://github.com/user-attachments/assets/36ef7815-7113-41d0-aee8-45531e684696" alt="251011_NATURE" width="45%">
-  <br>
-       <em>▶️ YouTubeで動作確認動画を再生する</em>
-  </a>
-</p>
 
 ---
 
